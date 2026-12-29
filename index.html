@@ -35,6 +35,25 @@
     .panel h1 { margin:0 0 8px; font-size:42px; text-transform:uppercase; } .panel p { margin:0 0 18px; font-weight:bold; }
     .panel button { border:0; border-radius:14px; background:#55b8ff; color:white; border-bottom:6px solid #2877bb; padding:13px 28px; font-size:19px; font-weight:900; cursor:pointer; }
     @media (max-height:650px) { .card { width:78px; height:92px; } .portrait { height:50px; font-size:34px; } #hand { bottom:8px; } #elixir { bottom:108px; } #elixirText { bottom:126px; } }
+     @media (max-width:430px) {
+       .topbar { top:8px; gap:6px; }
+       .score { min-width:70px; height:48px; border-width:3px; border-radius:15px; font-size:21px; }
+       .timer { min-width:68px; height:40px; font-size:18px; }
+       .tower-icon { width:23px; height:24px; }
+       #sound { top:10px; right:9px; width:38px; height:38px; }
+       #hand { gap:5px; bottom:max(10px,env(safe-area-inset-bottom)); }
+       .card { width:min(21vw,78px); height:102px; padding:5px 3px; border-width:3px; }
+       .portrait { height:55px; font-size:35px; }
+       .name { font-size:10px; }
+       .cost { width:27px; height:27px; font-size:13px; }
+       #elixir { bottom:119px; width:min(320px,82vw); }
+       #elixirText { bottom:138px; }
+       #status { top:62px; max-width:90vw; white-space:normal; text-align:center; }
+     }
+     @media (max-height:520px) and (max-width:700px) {
+       .card { height:82px; } .portrait { height:40px; font-size:30px; }
+       #hand { bottom:6px; } #elixir { bottom:95px; } #elixirText { bottom:114px; }
+     }
   </style>
 </head>
 <body>
